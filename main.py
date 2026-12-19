@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Sorry I'm late: in my dream I was early, survived the meeting, "
-    "and only woke up when they asked me to present."
+    "Sorry I'm late: I dreamed I'd already done today, "
+    "and my alarm didn't have the heart to make me repeat it."
 )
 
 
